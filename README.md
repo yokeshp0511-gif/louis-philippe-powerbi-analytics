@@ -1,39 +1,16 @@
-# Louis Philippe – Business Performance & Retail Analytics
+## Dashboard Screenshots
 
-## Project Overview
-An interactive 5-page Power BI dashboard developed to analyse retail business performance using a simulated Louis Philippe dataset containing 192,600 records across 8 relational tables.
+### 1. Executive Overview
+![Executive Overview](Screenshots/01_Executive_Overview.png)
 
-## Tools & Technologies
-- MySQL
-- Microsoft Power BI
-- DAX
-- Power Query
-- Data Visualization
+### 2. Product Analytics
+![Product Analytics](Screenshots/02_Product_Analytics.png)
 
-## Dashboard Pages
-1. Executive Overview
-2. Product Analytics
-3. Customer Analytics
-4. Regional & Store Analysis
-5. Sales & Employee Performance
+### 3. Customer Analytics
+![Customer Analytics](Screenshots/03_Customer_Analytics.png)
 
-## Key Features
-- Revenue and profitability analysis
-- Product and category performance
-- Customer behaviour and segmentation
-- Regional and store performance
-- Employee productivity analysis
-- Interactive KPI cards, slicers and visualizations
+### 4. Regional & Store Analysis
+![Regional and Store Analysis](Screenshots/04_Regional_Store_Analysis.png)
 
-## Project Files
-- Dashboard: Power BI `.pbix` file
-- Screenshots: All five dashboard pages
-- Documentation: Project report
-
-## Dataset Disclaimer
-This project uses simulated retail data for educational and portfolio purposes. It does not contain actual Louis Philippe company data.
-
-## Author
-Data Analytics Portfolio Project
-
-**Tools:** MySQL | Power BI | DAX | Power Query
+### 5. Sales & Employee Performance
+![Sales & Employee Performance](Screenshots/05_Sales_Employee_Performance.png)
